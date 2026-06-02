@@ -2,3 +2,5 @@
 *.out
 *.o
 *.json
+config.bat
+node_modules
